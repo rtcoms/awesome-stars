@@ -4113,7 +4113,7 @@
 - [ZilvinasKucinskas/FRP-EventSourcing](https://github.com/ZilvinasKucinskas/FRP-EventSourcing) - Functional Reactive Programming in Event Sourcing Systems
 - [hugo53/awesome-RemoteWork](https://github.com/hugo53/awesome-RemoteWork) - Resources for remote workers: approaches, hiring page, remote life and more.
 - [jetthoughts/react-typescript-rails-simple-integration](https://github.com/jetthoughts/react-typescript-rails-simple-integration) - Rails + Typescript + React.js
-- [DFE-Digital/architecture](https://github.com/DFE-Digital/architecture) - Guide to DfE architecture and design
+- [DFE-Digital/architecture](https://github.com/DFE-Digital/architecture) - Architecture Decision Records and architecture docs-as-code for DfE. Guidance moved to Deliver good services.
 - [DFE-Digital/govuk-rails-boilerplate](https://github.com/DFE-Digital/govuk-rails-boilerplate) - A simple boilerplate built on Ruby on Rails to kick start new services
 - [hihayk/matter](https://github.com/hihayk/matter) - 
 - [hihayk/shaper](https://github.com/hihayk/shaper) - interface styles shaper
