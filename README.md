@@ -4298,7 +4298,7 @@
 
 ## YAML 
 
-- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Ansible role to deploy scripting applications like PHP, Python, Ruby, etc. in a capistrano style
+- [ansistrano/deploy](https://github.com/ansistrano/deploy) - Atomic releases for PHP, Python, Ruby and Node.js applications, straight from Ansible. Rollbacks with ansistrano.rollback.
 
 
 ## License
