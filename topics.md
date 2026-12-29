@@ -298,6 +298,7 @@
 - [ui-design](#ui-design)
 - [unity](#unity)
 - [vagrant](#vagrant)
+- [vibe-coding](#vibe-coding)
 - [video](#video)
 - [vim](#vim)
 - [virtual-reality](#virtual-reality)
@@ -2962,6 +2963,7 @@
 - [vadimsva/popModal](https://github.com/vadimsva/popModal) - jquery plugin for showing tooltips, titles, modal dialogs and etc
 - [mvasilkov/readability2](https://github.com/mvasilkov/readability2) - Readability2 converts HTML to plain text.
 - [filepreviews/filepreviews.js](https://github.com/filepreviews/filepreviews.js) - Deprecated: JavaScript client library for the FilePreviews.io service
+- [sniperwolf/taggingJS](https://github.com/sniperwolf/taggingJS) - jQuery plugin to tagging like a charm!
 - [stidges/jquery-searchable](https://github.com/stidges/jquery-searchable) - Tiny, fast jQuery plugin to search through elements as you type.
 - [bigskysoftware/intercooler-js](https://github.com/bigskysoftware/intercooler-js) - Making AJAX as easy as anchor tags
 - [sql-js/sql.js](https://github.com/sql-js/sql.js) - A javascript library to run SQLite on the web.
@@ -3094,6 +3096,7 @@
 - [jessepollak/card](https://github.com/jessepollak/card) - :credit_card: make your credit card form better in one line of code
 - [kartik-v/bootstrap-fileinput](https://github.com/kartik-v/bootstrap-fileinput) - An enhanced HTML 5 file input for Bootstrap 5.x/4.x./3.x with file preview, multiple selection, and more features.
 - [andreruffert/rangeslider.js](https://github.com/andreruffert/rangeslider.js) - 🎚 HTML5 input range slider element  jQuery polyfill
+- [sniperwolf/taggingJS](https://github.com/sniperwolf/taggingJS) - jQuery plugin to tagging like a charm!
 - [stidges/jquery-searchable](https://github.com/stidges/jquery-searchable) - Tiny, fast jQuery plugin to search through elements as you type.
 - [bigskysoftware/intercooler-js](https://github.com/bigskysoftware/intercooler-js) - Making AJAX as easy as anchor tags
 - [sciactive/pnotify](https://github.com/sciactive/pnotify) - Beautiful JavaScript notifications with Web Notifications support.
@@ -5151,7 +5154,7 @@
 - [codrops/InlineAnchorStyles](https://github.com/codrops/InlineAnchorStyles) - A set of creative and modern inline anchor styles and effects for your inspiration.
 - [waako/Sketch-icon-template](https://github.com/waako/Sketch-icon-template) - Dimensions & Sketch template of images on the web: icons, profile, logo and banner images
 - [vinsol/fullcalendar-rails-engine](https://github.com/vinsol/fullcalendar-rails-engine) - Rails engine implementation of fullcalendar jQuery plugin(http://arshaw.com/fullcalendar/). Create, edit, delete, reschedule, resize events like google calendar.
-- [titon/toolkit](https://github.com/titon/toolkit) - User interface components built on React.
+- [titon-php/toolkit](https://github.com/titon-php/toolkit) - User interface components built on React.
 - [yunap/traceit](https://github.com/yunap/traceit) - jQuery plugin based on raphael.js that lets you dynamically trace page elements. Now also available as AngularJs directive:
 - [peachananr/fullpage-menu](https://github.com/peachananr/fullpage-menu) - Create a Full Page, Fully CSS3 Animated Menu for your Navigation with Full Page Menu
 - [peachananr/flatline_icon_free](https://github.com/peachananr/flatline_icon_free) - 180+ high quality & minimal icons webfont for Bootstrap Framework
@@ -5221,7 +5224,6 @@
 - [ansata-biz/sir-trevor-responsive-filemanager](https://github.com/ansata-biz/sir-trevor-responsive-filemanager) - SirTrevor plugin that integrates ResponsiveFilemanager instead of standard file selection dialog for "Image" block.
 - [jeremyevans/sequel](https://github.com/jeremyevans/sequel) - Sequel: The Database Toolkit for Ruby
 - [nytimes/pourover](https://github.com/nytimes/pourover) - A library for simple, fast filtering and sorting of large collections in the browser.   There is a community-maintained fork that addresses a handful of post-NYT issues available via @hhsnopek's https
-- [sniperwolf/taggingJS](https://github.com/sniperwolf/taggingJS) - jQuery plugin to tagging like a charm!
 - [visjs/vis](https://github.com/visjs/vis) - ⚠️ This project is not maintained anymore! Please go to https://github.com/visjs
 - [bigspaceship/shine.js](https://github.com/bigspaceship/shine.js) - A library for pretty shadows.
 - [hail2u/github-cheat-sheet](https://github.com/hail2u/github-cheat-sheet) - Cool features of GitHub
@@ -8004,6 +8006,10 @@
 ## vagrant 
 
 - [nemonik/hands-on-DevOps](https://github.com/nemonik/hands-on-DevOps) - A hands-on DevOps course covering the culture, methods and repeated practices of modern software development involving Packer, Vagrant, VirtualBox, Ansible, Kubernetes, K3s, MetalLB, Traefik, Docker-C
+
+## vibe-coding 
+
+- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first Multi-agent orchestration for Claude Code
 
 ## video 
 
