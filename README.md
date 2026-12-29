@@ -871,6 +871,7 @@
 ## JavaScript 
 
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first Multi-agent orchestration for Claude Code
 - [ykdojo/kaguya](https://github.com/ykdojo/kaguya) - A ChatGPT plugin that allows you to load and edit your local files in a controlled way, as well as run any Python, JavaScript, and bash script. (No longer active - check https://github.com/ykdojo/safe
 - [pdparchitect/ChatGPT-Assistant](https://github.com/pdparchitect/ChatGPT-Assistant) - 
 - [MikaeI/metallicss](https://github.com/MikaeI/metallicss) - Adaptive metallic finish for CSS
@@ -1722,7 +1723,7 @@
 - [lodash/lodash](https://github.com/lodash/lodash) - A modern JavaScript utility library delivering modularity, performance, & extras.
 - [kristopolous/TopLevel](https://github.com/kristopolous/TopLevel) - A New Way to Javascript Your HTML
 - [vinsol/fullcalendar-rails-engine](https://github.com/vinsol/fullcalendar-rails-engine) - Rails engine implementation of fullcalendar jQuery plugin(http://arshaw.com/fullcalendar/). Create, edit, delete, reschedule, resize events like google calendar.
-- [titon/toolkit](https://github.com/titon/toolkit) - User interface components built on React.
+- [titon-php/toolkit](https://github.com/titon-php/toolkit) - User interface components built on React.
 - [yunap/traceit](https://github.com/yunap/traceit) - jQuery plugin based on raphael.js that lets you dynamically trace page elements. Now also available as AngularJs directive:
 - [equiet/recognizer](https://github.com/equiet/recognizer) - A concept for advanced developer tools
 - [alekseykulikov/storage](https://github.com/alekseykulikov/storage) - Asynchronous browser storage with multiple back-ends (IndexedDB, WebSQL, localStorage)
@@ -3805,7 +3806,6 @@
 
 ## TypeScript 
 
-- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Teams-first Multi-agent orchestration for Claude Code
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 - [tiann/hapi](https://github.com/tiann/hapi) - App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok Build, vibe coding anytime, anywhere
 - [jhomra21/DO-better-auth-convex-testing](https://github.com/jhomra21/DO-better-auth-convex-testing) - Simple-ish project showcasing use of Cloudflare Durable Objects w/ Realtime Database per user
