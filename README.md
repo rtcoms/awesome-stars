@@ -620,7 +620,7 @@
 - [jpillora/xhook](https://github.com/jpillora/xhook) - Easily intercept and modify XHR request and response
 - [dbohdan/classless-css](https://github.com/dbohdan/classless-css) - A list of classless CSS themes/frameworks with screenshots
 - [justalever/kickoff_tailwind](https://github.com/justalever/kickoff_tailwind) - A rapid Rails 7 application template for personal use bundled with Tailwind CSS
-- [themesberg/flowbite](https://github.com/themesberg/flowbite) - Open-source UI component library and front-end development framework based on Tailwind CSS
+- [bergside/flowbite](https://github.com/bergside/flowbite) - Open-source UI component library and front-end development framework based on Tailwind CSS
 - [chr15m/DoodleCSS](https://github.com/chr15m/DoodleCSS) - A simple hand drawn HTML/CSS theme
 - [themesberg/tailwind-dashboard-windster](https://github.com/themesberg/tailwind-dashboard-windster) - Free and open-source admin dashboard interface built on top of Tailwind CSS and Flowbite
 - [gr2m/cloudflare-worker-github-oauth-login](https://github.com/gr2m/cloudflare-worker-github-oauth-login) - Use a Cloudflare worker for GitHub's OAuth login flow
@@ -1773,7 +1773,7 @@
 - [antimatter15/ocrad.js](https://github.com/antimatter15/ocrad.js) - OCR in Javascript via Emscripten
 - [ansata-biz/sir-trevor-responsive-filemanager](https://github.com/ansata-biz/sir-trevor-responsive-filemanager) - SirTrevor plugin that integrates ResponsiveFilemanager instead of standard file selection dialog for "Image" block.
 - [nytimes/pourover](https://github.com/nytimes/pourover) - A library for simple, fast filtering and sorting of large collections in the browser.   There is a community-maintained fork that addresses a handful of post-NYT issues available via @hhsnopek's https
-- [sniperwolf/taggingJS](https://github.com/sniperwolf/taggingJS) - jQuery plugin to tagging like a charm!
+- [sniperwolf/taggingJS](https://github.com/sniperwolf/taggingJS) - Lightweight jQuery tag input plugin with autocomplete, validation, clipboard support, keyboard navigation and customizable themes.
 - [visjs/vis](https://github.com/visjs/vis) - ⚠️ This project is not maintained anymore! Please go to https://github.com/visjs
 - [bigspaceship/shine.js](https://github.com/bigspaceship/shine.js) - A library for pretty shadows.
 - [localtunnel/localtunnel](https://github.com/localtunnel/localtunnel) - expose yourself
