@@ -82,7 +82,6 @@
 ## Astro 
 
 - [nas5w/interview-guide](https://github.com/nas5w/interview-guide) - An opinionated, actionable guide for software engineering interviews.
-- [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) - A curated list of awesome minimalist frameworks (simple and lightweight).
 
 ## C 
 
@@ -298,6 +297,7 @@
 - [north/north](https://github.com/north/north) - Design and development standards to align and guide your project.
 - [bjork24/Unison](https://github.com/bjork24/Unison) - Unifying named breakpoints across CSS, JS, and HTML
 - [intuio/awesomeness-boilerplate](https://github.com/intuio/awesomeness-boilerplate) - Awesomeness is a modular and flexible responsive framework
+- [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) - A curated list of minimalist frameworks and libraries — simple, lightweight, and focused on the essentials. Every section is sorted alphabetically.
 - [tobiasahlin/SpinKit](https://github.com/tobiasahlin/SpinKit) - A collection of loading indicators animated with CSS
 - [lemonmade/bigfoot](https://github.com/lemonmade/bigfoot) - A jQuery plugin for creating exceptional footnotes.
 - [codrops/ProgressButtonStyles](https://github.com/codrops/ProgressButtonStyles) - A set of flat and 3D progress button styles where the button itself serves as a progress indicator. 3D styles are used for showing the progress indication on one side of the button while rotating the 
@@ -3655,7 +3655,7 @@
 - [H-M-H/Weylus](https://github.com/H-M-H/Weylus) - Use your tablet as graphic tablet/touch screen on your computer.
 - [Y2Z/monolith](https://github.com/Y2Z/monolith) - ⬛️ GUI/CLI tool and library for saving complete web pages as a single HTML file
 - [jacobdeichert/wasm-astar](https://github.com/jacobdeichert/wasm-astar) - 👾 Rust WebAssembly A* Pathfinding Demo
-- [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) - The zero configuration build tool for the web. 📦🚀
+- [parcel-bundler/parcel](https://github.com/parcel-bundler/parcel) - The batteries-included build tool for the web. 📦🚀
 - [nikivdev/code](https://github.com/nikivdev/code) - 
 - [ivanceras/svgbob](https://github.com/ivanceras/svgbob) - Convert your ascii diagram scribbles into happy little SVG
 - [tildeio/helix](https://github.com/tildeio/helix) - Native Ruby extensions without fear
